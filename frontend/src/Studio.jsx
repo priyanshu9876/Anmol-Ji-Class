@@ -41,7 +41,7 @@ export function Orbit({variant=0}){
  },[variant])
  return <canvas className="orbit" ref={ref} width="660" height="520" aria-hidden="true"/>
 }
-export function Brand(){return <span className="ajbrand"><img src="/logo.png" alt=""/>Anmol_Ji_Class</span>}
+export function Brand(){return <span className="ajbrand"><img src="/samprix.svg" alt=""/>SamPriX</span>}
 export function Side({page,go,back,logout,theme,toggleTheme}){
  const [open,show]=useState(false)
  function visit(k){show(false);go(k)}
@@ -67,7 +67,7 @@ export function Side({page,go,back,logout,theme,toggleTheme}){
 export function Banner({page,title,children}){
  const index=routes.findIndex(r=>r[0]===page),r=routes[index]
  return <header className={'banner '+page} style={{'--tone':r?.[4]||'#6947df'}}>
- <Orbit variant={index+1}/><div><small>{page==='home'?'ANMOL_JI_CLASS   /   STUDENT SPACE':index<4?'EXAM PREP':'PRACTICE'}</small>
+ <Orbit variant={index+1}/><div><small>{page==='home'?'SAMPRIX   /   STUDENT SPACE':index<4?'EXAM PREP':'PRACTICE'}</small>
  <h1>{title}</h1><p>{r?.[3]||'Choose a study path or jump into a timed challenge.'}</p>{children}</div></header>
 }
 export function Home({go,data}){
@@ -81,3 +81,5 @@ export function Home({go,data}){
   </button>)}</div>
  </main>
 }
+
+

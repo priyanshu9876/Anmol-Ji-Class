@@ -173,7 +173,7 @@ progress {accent-color:var(--accent)}
 .createPack>* , .desk select {max-width:100%;min-width:0}
 .createPack textarea {font:inherit;background:var(--bg);color:var(--ink);padding:12px}
 
-/* Anmol_Ji_Class */
+/* SamPriX */
 :root,:root[data-theme=dark]{--bg:#0e1020;--surface:#181b30;--surface-2:#232740;--line:#303550;--ink:#f4f4ff;--muted:#b2bad3;--accent:#b2a4ff;--accent-soft:#322c56}
 :root[data-theme=light]{--bg:#f5f6fc;--surface:#fff;--surface-2:#f2f4fc;--line:#e0e4f0;--ink:#19203d;--muted:#5c6581;--accent:#5b39c7;--accent-soft:#eeeaff}
 body{font-family:Inter,"Segoe UI",system-ui,sans-serif;line-height:1.55}
@@ -259,3 +259,4 @@ button:disabled{cursor:default}
 .pass8,.fail8{margin:6px 0;padding:6px 10px;border-radius:7px;animation:lift8 .24s both}
 .pass8{color:var(--ok);background:var(--ok-soft)}
 .fail8{color:var(--bad);background:var(--bad-soft)}
+
