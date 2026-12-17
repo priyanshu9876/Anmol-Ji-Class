@@ -142,3 +142,18 @@ def diagnose(lang,code):
             msg=proc.stderr or proc.stdout
             return parse_errors(lang,msg) or [dict(line=0,column=0,message=msg[:400])]
         return []
+
+# Disable local code execution on Render
+if os.getenv("RENDER") == "true":
+
+    def available():
+        return []
+
+    def run_many(*args, **kwargs):
+        return {
+            "compile_error": "Online compiler is temporarily disabled."
+        }
+
+    def diagnose(*args, **kwargs):
+        return []
+

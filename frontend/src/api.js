@@ -1,3 +1,4 @@
+const API_BASE = import.meta.env.VITE_API_URL || "";
 const store = {
   get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
   set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* storage blocked */ } },
@@ -15,7 +16,7 @@ async function call(path, method = "GET", body) {
   const isForm = typeof FormData !== "undefined" && body instanceof FormData;
   const headers = { Authorization: "Bearer " + (auth.token() || "") };
   if (!isForm) headers["Content-Type"] = "application/json";
-  const res = await fetch("/api" + path, {
+  const res = await fetch(API_BASE + "/api" + path, {
     method,
     headers,
     body: body ? (isForm ? body : JSON.stringify(body)) : undefined,
@@ -62,7 +63,7 @@ export const api = {
     f.append("ai_solve", solve ? "1" : "0");
     return new Promise((resolve, reject) => {
       const x = new XMLHttpRequest();
-      x.open("POST", "/api/mcq/pdf/");
+      x.open("POST", API_BASE + "/api/mcq/pdf/");
       x.setRequestHeader("Authorization", "Bearer " + auth.token());
       x.responseType = "json";
       x.upload.onprogress = e => e.lengthComputable && progress(Math.floor(100*e.loaded/e.total));
@@ -82,7 +83,7 @@ export const api = {
     f.append("area",area); f.append("ai_solve",solve?"1":"0");
     return new Promise((resolve,reject)=>{
       const x=new XMLHttpRequest();
-      x.open("POST","/api/mcq/pdf/jobs/create/");
+      x.open("POST",API_BASE + "/api/mcq/pdf/jobs/create/");
       x.setRequestHeader("Authorization","Bearer "+auth.token());
       x.responseType="json";
       x.upload.onprogress=e=>e.lengthComputable&&progress(Math.floor(100*e.loaded/e.total));
@@ -92,7 +93,7 @@ export const api = {
     });
   },
   pdfDownload: async (id,kind) => {
-    const res=await fetch("/api/mcq/pdf/jobs/"+id+"/download/"+kind+"/",{headers:{Authorization:"Bearer "+auth.token()}});
+    const res=await fetch(API_BASE + "/api/mcq/pdf/jobs/"+id+"/download/"+kind+"/",{headers:{Authorization:"Bearer "+auth.token()}});
     if(!res.ok) throw new Error("Export is not available yet.");
     const url=URL.createObjectURL(await res.blob());
     const a=document.createElement("a");
@@ -102,3 +103,4 @@ export const api = {
   mcqDeleteSet: (source) => call("/mcq/source/delete/", "POST", { source }),
   mcqGenerate: (area, topic, ssc) => call("/mcq/generate/", "POST", { area, topic, ssc }),
 };
+
