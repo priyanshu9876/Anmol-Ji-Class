@@ -1,0 +1,40 @@
+# Python
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# API keys and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Private study material
+Study/
+*.pdf
+media/
+uploads/
+
+# Plugin backups
+pdf_plugin_backup_*/
+PDF_Plugin_Update/
+*.bak
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# Generated PDF processing files
+processing_output/

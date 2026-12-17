@@ -1,0 +1,182 @@
+# Beginner Problems
+## Fundamentals of Programming
+Breaking The Myth|T; Programming and What Are Computers?|T; How to Think Like a Programmer|T; Flowcharts and Pseudocode|T; Flowchart Problem-Solving|T; Dry Runs, Edge Cases and Debugging|T; Programming Languages and Choosing a Path|T
+## Language Basics
+Learn C++|B; Learn Java|B; Learn Python|B
+## Patterns
+Pattern {1..19}|B; Pattern {20..22}|C
+## Time Complexity
+Theory with examples|C
+## Standard Libraries & Collections
+STL|C; Java Collections|C; Python Libraries Part 1|B; Python Libraries Part 2|C
+## Concept Basics
+Basic Maths|B; Basic Arrays|B; Basic Hashing|B; Basic String|B
+## Basic Maths
+Count all Digits of a Number|B; Count number of odd digits in a number|B; Reverse a number|C; Palindrome Number|B; Return the Largest Digit in a Number|B; Factorial of a given number|B; Check if the Number is Armstrong|B; Check for Perfect Number|B; Check for Prime Number|C; Count of Prime Numbers till N|B; GCD of Two Numbers|C; LCM of two numbers|C; Divisors of a Number|C
+## Basic Arrays
+Sum of Array Elements|B; Count of odd numbers in Array|B; Check if the Array is Sorted I|B; Reverse an array|B
+## Basic Hashing
+Highest Occurring Element in an Array|C; Second Highest Occurring Element|C; Sum of Highest and Lowest Frequency|C
+## Basic Strings
+Reverse a String II|B; Palindrome Check|C; Largest Odd Number in a String|C; Longest Common Prefix|C; Isomorphic Strings|B; Rotate String|C; Valid Anagram|B; Sort Characters by Frequency|C
+## Basic Recursion
+Recursion Theory|C; Recursion Concepts with Parameters|C; Sum of First N Numbers|B; Factorial of a Given Number|B; Sum of Array Elements II|B; Reverse a String I|B; Check if String is Palindrome or Not|B; Check if a Number is Prime or Not|C; Reverse an array 2|C; Check if the Array is Sorted II|B; Sum of Digits in a Given Number|B; Fibonacci Number|C
+# Sorting
+## Algorithms
+Selection Sort|C; Bubble Sort|C; Insertion Sorting|C; Merge Sorting|C; Quick Sorting|C; Recursive Bubble Sort|C; Recursive Insertion Sort|C
+# Arrays
+## Fundamentals
+Linear Search|B; Largest Element|B; Second Largest Element|B; Maximum Consecutive Ones|B; Left Rotate Array by One|B; Left Rotate Array by K Places|C
+## Logic Building
+Move Zeros to End|B; Remove duplicates from sorted array|B; Find missing number|B; Union of two sorted arrays|C; Intersection of two sorted arrays|C
+## FAQs (Medium)
+Majority Element-I|C; Leaders in an Array|C; Rearrange array elements by sign|C; Print the matrix in spiral manner|C; Pascal's Triangle I|C; Pascal's Triangle II|C; Pascal's Triangle III|C; Rotate matrix by 90 degrees|C; Set Matrix Zeroes|C; Two Sum|B; 3 Sum|C; 4 Sum|P; Sort an array of 0's 1's and 2's|C; Kadane's Algorithm|C; Next Permutation|C
+## FAQs (Hard)
+Majority Element-II|C; Find the repeating and missing number|C; Count Inversions|P; Reverse Pairs|P; Maximum Product Subarray in an Array|C; Merge two sorted arrays without extra space|C
+# Hashing
+## Theory
+Basic Hashing|B
+## FAQs
+Longest Consecutive Sequence in an Array|C; Longest subarray with sum K|C; Largest Subarray with Sum 0|C; Count subarrays with given sum|C; Count subarrays with given xor K|P
+# Binary Search
+## Fundamentals
+Search X in sorted array|B; Lower Bound|C; Upper Bound|C
+## Logic Building
+Search insert position|B; Floor and Ceil in Sorted Array|C; First and last occurrence|C; Search in rotated sorted array-I|C; Search in rotated sorted array-II|C; Find minimum in Rotated Sorted Array|C; Find out how many times the array is rotated|C; Single element in sorted array|C; Count Occurrences in a Sorted Array|C
+## On answers
+Find square root of a number|C; Find Nth root of a number|C; Find the smallest divisor|C; Koko eating bananas|P; Minimum days to make M bouquets|P; Capacity to Ship Packages Within D Days|P; Kth Missing Positive Number|P; Painter's Partition|P
+## FAQs
+Aggressive Cows|P; Book Allocation Problem|P; Find peak element|C; Median of 2 sorted arrays|P; Kth element of 2 sorted arrays|P; Minimize Max Distance to Gas Station|P; Split array - largest sum|P
+## 2D Arrays
+Find row with maximum 1's|C; Search in a 2D Matrix|C; Search in 2D matrix - II|C; Find Peak Element - II|C; Matrix Median|P
+# Strings (Basic and Medium)
+## Parentheses
+Remove Outermost Parentheses|C; Maximum Nesting Depth of the Parentheses|C
+## String Conversions
+Roman to Integer|B; String to Integer (atoi)|C
+## Substring Problems
+Count Number of Substrings|P; Longest Palindromic Substring|C; Sum of Beauty of All Substrings|C
+# Recursion
+## Implementation Problems
+Pow(x,n)|C; Generate Parentheses|C; Power Set|C; Count Good Numbers|C; Reverse a Stack|C
+## Subsequence Pattern Problems
+Learn All Patterns of Subsequences (Theory)|T; Check if there exists a subsequence with sum K|C; Count all subsequences with sum K|C; Generate Binary Strings Without Consecutive 1s|C
+## FAQs (Medium)
+Combination Sum|C; Combination Sum II|C; Subsets I|C; Subsets II|C; Combination Sum III|P
+## Hard
+Letter Combinations of a Phone Number|P
+## FAQs (Hard)
+Palindrome partitioning|P; Word Search|P; N Queen|P; Rat in a Maze|P; M Coloring Problem|P; Sudoku Solver|P; Expression Add Operators|P
+# Linked-List
+## Fundamentals (Single LL)
+Introduction to Singly LinkedList|B; Traversal in Linked List|B; Deletion in Linked List|C; Insertion in Linked List|C; Deletion of the head of LL|C; Deletion of the tail of Linked List|C; Deletion of the Kth element of Linked List|C; Delete the element with value X|C; Insertion at the head of Linked List|C; Insertion at the tail of Linked List|C; Insertion at the Kth position of Linked List|C; Insertion before the value X in Linked List|C; Find the length of the Linked List|B; Search in Linked List|C
+## Fundamentals (Doubly LL)
+Introduction to Doubly LL|B; Deletion in Doubly LL|C; Insertion in DLL|C; Convert Array to Doubly Linked List|C; Delete Tail of Doubly Linked List|C; Delete Kth Element of Doubly Linked List|C; Removing given node in Doubly Linked List|C; Insert node before head in Doubly Linked List|C; Insert node before tail in Doubly Linked List|C; Insert node before (kth node) in Doubly Linked List|C; Insert before given node in Doubly Linked List|C; Delete head of Doubly Linked List|C; Reverse a Doubly Linked List|C
+## Logic Building
+Add two numbers in Linked List|C; Segregate odd and even nodes in Linked List|C; Sort a Linked List of 0's 1's and 2's|C; Remove Nth node from the back of the LL|C; Reverse a LL|C
+## FAQs (Medium)
+Add one to a number represented by LL|C; Find Middle of Linked List|B; Delete the middle node in LL|C; Check if LL is palindrome or not|C; Find the intersection point of Y LL|C; Detect a loop in LL|C; Find the starting point in LL|C; Length of loop in LL|C
+## FAQs (Hard)
+Reverse LL in group of given size K|P; Rotate a LL|C; Merge two Sorted Lists|B; Flattening of LL|P; Sort LL|C; Clone a LL with random and next pointer|P
+## FAQs (DLL)
+Delete all occurrences of a key in DLL|C; Remove duplicates from sorted DLL|C; Find Pairs with Given Sum in Doubly Linked List|C
+# Bit Manipulation
+## Theory
+Introduction to Bits and Tricks|B
+## Bit Fundamentals
+Check if the i-th bit is Set or Not|B; Check if a Number is Odd or Not|B; Check if a Number is Power of 2 or Not|B; Count the Number of Set Bits|B; Set the Rightmost Unset Bit|B; Swap Two Numbers|B
+## Problems
+Minimum Bit Flips to Convert Number|B; Single Number - I|B; Single Number - II|C; Single Number - III|P; Divide two numbers without multiplication and division|C; Power Set Bit Manipulation|C; XOR of numbers in a given range|C
+# Greedy Algorithms
+## Easy
+Assign Cookies|C; Lemonade Change|C; Fractional Knapsack|C; Jump Game - I|C
+## Scheduling and Interval Problems
+Shortest Job First|C; Job sequencing Problem|C; N meetings in one room|C; Non-overlapping Intervals|C; Insert Interval|C; Merge Intervals|C; Minimum number of platforms required for a railway|C
+## Hard
+Valid Parenthesis Checker|P; Candy|P; Jump Game II|P
+# Sliding Window / 2 Pointer
+## Pattern and Template
+Theory|C
+## Constant Window
+Maximum Points You Can Obtain from Cards|C
+## Longest and Smallest Window Problems
+Longest Substring Without Repeating Characters|C; Max Consecutive Ones III|C; Fruit Into Baskets|C; Longest Substring With At Most K Distinct Characters|P; Longest Repeating Character Replacement|P; Minimum Window Substring|P; Minimum Window Subsequence|P
+## Counting Subarrays / Substrings Problems
+Number of Substrings Containing All Three Characters|C; Binary Subarrays With Sum|C; Count number of Nice subarrays|P; Subarrays with K Different Integers|P
+# Stack / Queues
+## Implementation
+Implementation using different DS|C; Implement Stack using Arrays|C; Implement Queue using Arrays|C; Implement Stack using Queue|C; Implement Queue using Stack|C; Implement stack using Linkedlist|C; Implement queue using Linkedlist|C; Balanced Paranthesis|C
+## Prefix, Infix and Postfix Conversions
+Infix to Postfix Conversion|C; Infix to Prefix Conversion|C; Prefix to Infix Conversion|C; Prefix to Postfix Conversion|C; Postfix to Infix Conversion|C; Postfix to Prefix Conversion|C
+## Monotonic Stack
+Next Greater Element|C; Next Greater Element - 2|C; Asteroid Collision|C; Sum of Subarray Minimums|C; Sum of Subarray Ranges|C; Remove K Digits|C; Next Smaller Element|C
+# Binary Trees
+## Theory/Traversals
+Introduction|B; Inorder Traversal|B; Preorder Traversal|B; Postorder Traversal|B; Level Order Traversal|C; Pre, Post, Inorder in one traversal|C
+## Medium Problems
+Maximum Depth in BT|C; Check if two trees are identical or not|C; Check for balanced binary tree|C; Diameter of Binary Tree|C; Maximum path sum|P; Check for symmetrical BTs|C; Children Sum Property in Binary Tree|C
+## FAQs
+Zig Zag or Spiral Traversal|C; Boundary Traversal|C; Vertical Order Traversal|P; Top View of BT|C; Bottom view of BT|C; Right/Left View of BT|C; Print root to leaf path in BT|C; Lowest Common Ancestor in BT|P; Maximum Width of BT|P; Print all nodes at a distance of K in BT|P; Minimum time taken to burn the BT from a given Node|P; Count total nodes in a complete BT|C; Flatten Binary Tree to Linked List|P
+## Construction Problems
+Requirements needed to construct a unique BT|C; Construct a BT from Preorder and Inorder|C; Construct a BT from Postorder and Inorder|C; Serialize and De-serialize BT|P
+## Traversal in Constant Space
+Morris Inorder Traversal|P; Morris Preorder Traversal|P
+# Binary Search Trees
+## Theory and Basics
+Introduction to BST|B; Search in BST|B; Floor and Ceil in a BST|C; Minimum and Maximum in BST|B
+## Medium
+Insert a given node in BST|C; Delete a node in BST|C; Kth Smallest and Largest element in BST|C; Check if a tree is a BST or not|C; LCA in BST|C; Construct a BST from a preorder traversal|C; Inorder successor and predecessor in BST|C
+# Heaps
+## Theory and Implementation
+Heaps (Theory)|C; Heapify Algorithm|C; Build heap from a given Array|C; Implement Min Heap|C; Implement Max Heap|C; Check if an array represents a min heap|C; Convert Min Heap to Max Heap|C; Heap Sort|P; K-th Largest element in an array|P
+## FAQs
+Kth largest element in a stream of running integers|P; Sort a K-Sorted Array|C; Merge K sorted Lists|P; Replace Elements by Their Rank|C; Task Scheduler|C; Hand of Straights|C; Design Twitter|C; Minimum Cost to Connect Sticks|C; Maximum Sum Combination|C; Find Median from Data Stream|P; Top K Frequent Elements|C
+# Graphs
+## Theory and traversals
+Introduction to Graph|B; Traversal Techniques|C; Connected Components|C
+## Traversal Problems
+Number of provinces|C; Number of islands|C; Flood fill algorithm|C; Number of enclaves|C; Rotten Oranges|C; Distance of nearest cell having one|C; Surrounded Regions|C; Number of distinct islands|C
+## Cycles
+Detect a cycle in an undirected graph|C; Bipartite graph|C; Topological sort or Kahn's algorithm|C; Detect a cycle in a directed graph|C
+## Hard Problems
+Find eventual safe states|P; Course Schedule I|P; Course Schedule II|P; Alien Dictionary|P; Shortest path in DAG|C; Shortest path in undirected graph with unit weights|C; Word ladder I|P; Word ladder II|P
+## Shortest Path Algorithms
+Dijkstra's algorithm|C; Print Shortest Path|C; Shortest Distance in a Binary Maze|C; Path with minimum effort|C; Cheapest flight within K stops|P; Minimum multiplications to reach end|P; Number of ways to arrive at destination|P; Bellman ford algorithm|P; Floyd warshall algorithm|P; Find the city with the smallest number of neighbors|P; Network Delay Time|C; Swim in Rising Water|P
+## Minimum Spanning Tree
+MST theory|C; Disjoint Set|C; Find the MST weight|C
+## Hard Problems II
+Number of operations to make network connected|C; Accounts merge|C; Number of islands II|P; Making a large island|P; Most stones removed with same row or column|P
+## Additional Algorithms
+Kosaraju's algorithm|P; Bridges in graph|P; Articulation point in graph|P
+# Dynamic Programming
+## Introduction
+Introduction to DP|B
+## 1D DP
+Climbing stairs|C; Frog Jump|C; Frog jump with K distances|C; Maximum sum of non adjacent elements|C; House robber|C
+## 2D DP
+Ninja's training|C
+## DP on grids
+Grid unique paths|C; Unique paths II|P; Minimum Falling Path Sum|C; Triangle|C; Cherry pickup II|P; Count Square Submatrices with All Ones|P
+## DP on stocks
+Best time to buy and sell stock|C; Best time to buy and sell stock II|C; Best time to buy and sell stock III|P; Best time to buy and sell stock IV|P; Best time to buy and sell stock with transaction fees|C; Best Time to Buy and Sell Stock with Cooldown|C
+## DP on subsequences
+Subset sum equals to target|C; Partition equal subset sum|C; Partition a set into two subsets with minimum absolute sum difference|P; Count subsets with sum K|C; Count partitions with given difference|C; 0 and 1 Knapsack|C; Minimum coins|C; Target sum|C; Coin change II|P; Unbounded knapsack|C; Rod cutting problem|P
+## LIS
+Longest Increasing Subsequence|C; Print Longest Increasing Subsequence|P; Largest Divisible Subset|C; Longest String Chain|C; Longest Bitonic Subsequence|C; Number of Longest Increasing Subsequences|C
+## DP on strings
+Longest common subsequence|C; Longest common substring|C; Longest palindromic subsequence|C; Minimum insertions to make string palindrome|P; Minimum insertions or deletions to convert string A to B|C; Shortest common supersequence|P; Distinct subsequences|P; Edit distance|P; Wildcard matching|P; Word Break|C; Count Palindromic Subsequences|P
+## MCM DP
+Matrix chain multiplication|P; Burst balloons|P; Palindrome partitioning II|P; Partition Array for Maximum Sum|P; Minimum cost to cut the stick|P; Different Ways to Evaluate a Boolean Expression|P
+# Tries
+## Theory
+Bit PreRequisites for TRIE Problems|T; Trie Implementation and Operations|C; Trie Implementation and Advanced Operations|C
+## Problems
+Longest Word with All Prefixes|C; Number of distinct substrings in a string|P; Maximum XOR of two numbers in an array|C; Maximum Xor with an element from an array|P
+# Strings (Advanced Algo)
+## Medium Problems
+Reverse every word in a string|C; Minimum number of bracket reversals to make an expression balanced|C; Count and say|C
+## Advanced Problems (Less asked)
+Hashing In Strings (Theory)|T; Rabin Karp Algorithm|P; Z function|P; KMP Algorithm or LPS array|P; Shortest Palindrome|P; Longest happy prefix|P
+# Maths
+## Sieve of Eratosthenes
+Print all primes till N|C; Prime factorisation of a Number|C; Count primes in range L to R|P

@@ -1,0 +1,33 @@
+# NQT · Numerical Ability
+## Number Fundamentals
+Number System and Types of Numbers|T; Divisibility Rules|T; HCF and LCM|T; Remainders and Cyclicity|T; Fractions and Decimals|T; Surds, Indices and Roots|T; Simplification and Approximation|T
+## Percentages and Business Maths
+Percentages|T; Profit and Loss|T; Discount and Marked Price|T; Simple Interest|T; Compound Interest|T; Ratio and Proportion|T; Partnership|T; Mixtures and Alligation|T; Averages|T; Problems on Ages|T
+## Time, Speed and Work
+Time and Work|T; Pipes and Cisterns|T; Speed, Time and Distance|T; Problems on Trains|T; Boats and Streams|T; Races and Circular Tracks|T; Clocks|T; Calendars|T
+## Counting, Chance and Data
+Permutations and Combinations|T; Probability|T; Number Series|T; Linear and Quadratic Equations|T; Mensuration (2D and 3D)|T; Geometry Basics|T; Data Interpretation (Tables and Charts)|T
+# NQT · Verbal Ability
+## Grammar
+Subject-Verb Agreement|T; Tenses|T; Articles and Determiners|T; Prepositions|T; Active and Passive Voice|T; Direct and Indirect Speech|T; Error Spotting|T; Sentence Correction|T
+## Vocabulary
+Synonyms and Antonyms|T; Idioms and Phrases|T; One-Word Substitutes|T; Commonly Confused Words|T; Spelling Correction|T
+## Comprehension and Usage
+Reading Comprehension|T; Cloze Test (Fill in the Blanks)|T; Para Jumbles (Sentence Rearrangement)|T; Sentence Completion|T; Email and Formal Writing Basics|T
+# NQT · Reasoning Ability
+## Verbal Reasoning
+Letter and Number Series|T; Coding-Decoding|T; Blood Relations|T; Direction Sense|T; Ranking and Order|T; Syllogisms|T; Statements and Conclusions|T; Statements and Assumptions|T
+## Arrangements and Puzzles
+Linear Seating Arrangement|T; Circular Seating Arrangement|T; Floor and Box Puzzles|T; Scheduling Puzzles|T; Truth-Teller and Liar Puzzles|T
+## Non-Verbal and Analytical
+Venn Diagrams|T; Analogy and Odd One Out|T; Data Sufficiency|T; Cubes and Dice|T; Pattern Completion|T; Mirror and Water Images|T
+# NQT · Advanced Quant & Reasoning
+## Advanced Quantitative
+Advanced Number System|T; Advanced Permutation and Combination|T; Conditional Probability|T; Relative Motion (Speed, Time, Distance)|T; Work and Wages|T; Logarithms and Inequalities|T; Sequences and Series|T; Coordinate and Advanced Geometry|T; Advanced Data Interpretation|T
+## Advanced Reasoning
+Complex Seating and Multi-Variable Puzzles|T; Logical Deduction|T; Critical Reasoning|T; Input-Output and Pattern Logic|T; Advanced Data Sufficiency|T
+# NQT · Coding Skills
+## Exam Skills
+Reading Input and Printing Output (stdin/stdout)|T; Choosing a Language (C, C++, Java, Python)|T; Handling Edge Cases and Hidden Test Cases|T; Time Complexity and Constraints|T; Debugging Wrong Answers|T
+## Topics Asked in Coding
+Strings and Palindromes|T; Arrays and Matrices|T; Number Theory (Primes, GCD, Digits)|T; Sorting and Searching|T; Recursion and Basic DP|T; Hashing and Counting|T; Greedy Basics|T
